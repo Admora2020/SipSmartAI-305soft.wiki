@@ -2,7 +2,7 @@
 
 The SipSmart app follows a clean client-to-cloud architecture that connects the FlutterFlow frontend, a cloud API service for barcode lookups, and Firebase for authentication and data storage. This section describes how each major component interacts and how data flows through the system.
 
-🎨 System Architecture Diagram
+# System Architecture Diagram
 
 <img width="686" height="696" alt="ach" src="https://github.com/user-attachments/assets/6044fbaf-f22b-4e85-a17c-9e5cfdf9696e" />
 
@@ -23,7 +23,7 @@ The frontend handles all user interactions and UI logic. It includes:
 
 The frontend triggers API calls and sends structured drink data to the backend.
 
-#API / Cloud Function Layer
+# API / Cloud Function Layer
 
 SipSmart uses an external API to look up drink information by barcode.
 
@@ -71,6 +71,6 @@ Backend
 Firebase Auth
 Firebase Firestore
 
-#Summary
+# Summary
 
 SipSmart’s architecture keeps things simple and scalable: Frontend handles UI, scanning, and calculations. API layer fetches drink details using external barcode lookup. Backend securely authenticates users and stores all drink data. Golden Path dynamically updates based on Firestore changes. This structure makes the app fast, modular, and easy to maintain.
