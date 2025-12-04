@@ -20,7 +20,7 @@ This documentation also ensures proper alignment between UI/UX design and techni
 
 Below is an overview of the main wireframe screens used within SipSmart AI. These wireframes represent the layout structure, navigation flow, and key UI elements shown to users.
 
-<img width="3000" height="1328" alt="image" src="https://github.com/user-attachments/assets/54d0c39b-47a3-4b41-ae7f-ad2d6d20dcdb" />
+<img width="2000" height="1000" alt="image" src="https://github.com/user-attachments/assets/54d0c39b-47a3-4b41-ae7f-ad2d6d20dcdb" />
 
 ## Initial Screen
 
