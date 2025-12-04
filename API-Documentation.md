@@ -17,14 +17,8 @@ https://api.barcodelookup.com/v3/products?barcode=9780140157376&formatted=y&key=
 ### Query Parameters
 | Parameter | Description |
 |----------|-------------|
-| `barcode` | UPC/EAN code scanned by the camera |
-| `formatted` | Whether the response is formatted (optional) |
+| `barcode` | UPC code scanned by the camera |
 | `key` | Your API key stored securely in FlutterFlow |
-
-### Headers  
-No special headers required unless you add them.
-
----
 
 ## Response Format
 
