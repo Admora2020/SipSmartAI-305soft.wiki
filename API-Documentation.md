@@ -1,4 +1,4 @@
-API Documentation
+## API Documentation
 
 ## Purpose
 This page documents the external API used by SipSmart AI. The app uses the Barcode Lookup to retrieve product details when a user scans a drink barcode. The API provides information such as drink name, brand, size, images, and descriptions.
@@ -11,7 +11,7 @@ SipSmart uses the following endpoint:
 
 https://api.barcodelookup.com/v3/products?barcode=9780140157376&formatted=y&key=555jm6uhtd3xo4jxdbirneh79vu8n7
 
-### Method  
+## Method  
 `GET`
 
 ### Query Parameters
