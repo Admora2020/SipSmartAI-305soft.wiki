@@ -62,17 +62,17 @@ Below is an overview of the main wireframe screens used within SipSmart AI. Thes
 
 <img width="551" height="1181" alt="image" src="https://github.com/user-attachments/assets/0091e7d1-d020-440b-9456-029b98ac313b" />
 
-##App Screen Flow
+# App Screen Flow
 
 The app screen flow describes how users move through SipSmart from the moment they open the app to logging drinks and tracking their progress. The experience begins with the user either creating an account or logging into an existing one. First-time users are taken through an onboarding sequence where they provide key information such as their birthday, gender, height, weight, and alcohol tolerance. This data is used to personalize BAC calculations and sober-time estimates. After onboarding, users arrive at the Golden Path dashboard, which becomes the main hub of the app. From here, they can view their BAC, remaining sober time, standard drinks consumed, and their overall risk level. The Golden Path also allows users to quickly add drinks, access their profile, and update personal information.
 
 When adding a drink, users can choose from preset drink options, manually input drink details, or use the barcode scanner to automatically retrieve product information. Once a drink is saved, the app writes the entry to Firestore, and the Golden Path updates instantly to reflect the user’s new BAC and sober-time calculations. Users can repeat this process, update their profile, or continue tracking their night through the Golden Path.
 
-##Flowchart Description
+# Flowchart Description
 
 The screen flow begins with the user signing up or logging into the app. If the user is new, they proceed through a guided onboarding flow that collects essential details needed for accurate BAC tracking. Once onboarding is complete, the user is directed to the Golden Path, which serves as the central dashboard for monitoring drinking progress. From the Golden Path, users can navigate to the Add Drink screen, where they choose between presets, manual entry, or barcode scanning. Depending on the option selected, the user either enters drink information or scans a barcode, and the app pre-fills details retrieved from an external API. After confirming the drink, the data is saved to Firestore and the user returns to the Golden Path, which now reflects updated drink totals, risk levels, and sober-time calculations.
 
-<img width="2000" height="850" alt="image" src="https://github.com/user-attachments/assets/6817cdd1-bd24-4d86-b954-32cf44a51621" />
+<img width="2500" height="750" alt="image" src="https://github.com/user-attachments/assets/6817cdd1-bd24-4d86-b954-32cf44a51621" />
 
 
 
