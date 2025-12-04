@@ -20,7 +20,7 @@ This documentation also ensures proper alignment between UI/UX design and techni
 
 Below is an overview of the main wireframe screens used within SipSmart AI. These wireframes represent the layout structure, navigation flow, and key UI elements shown to users.
 
-<img width="2031" height="1328" alt="image" src="https://github.com/user-attachments/assets/54d0c39b-47a3-4b41-ae7f-ad2d6d20dcdb" />
+<img width="3000" height="1328" alt="image" src="https://github.com/user-attachments/assets/54d0c39b-47a3-4b41-ae7f-ad2d6d20dcdb" />
 
 ## Initial Screen
 
@@ -56,7 +56,7 @@ Below is an overview of the main wireframe screens used within SipSmart AI. Thes
 
 # NPS
 
-<img width="540" height="1172" alt="image" src="https://github.com/user-attachments/assets/af3ed9e3-1b3e-47ba-b823-3169279b67d9" /
+<img width="540" height="1179" alt="image" src="https://github.com/user-attachments/assets/7402559f-0bab-462e-89a7-69626c7c0bd5" />
 
 # The Golden Path
 
@@ -72,7 +72,7 @@ When adding a drink, users can choose from preset drink options, manually input 
 
 The screen flow begins with the user signing up or logging into the app. If the user is new, they proceed through a guided onboarding flow that collects essential details needed for accurate BAC tracking. Once onboarding is complete, the user is directed to the Golden Path, which serves as the central dashboard for monitoring drinking progress. From the Golden Path, users can navigate to the Add Drink screen, where they choose between presets, manual entry, or barcode scanning. Depending on the option selected, the user either enters drink information or scans a barcode, and the app pre-fills details retrieved from an external API. After confirming the drink, the data is saved to Firestore and the user returns to the Golden Path, which now reflects updated drink totals, risk levels, and sober-time calculations.
 
-<img width="2048" height="1039" alt="image" src="https://github.com/user-attachments/assets/6817cdd1-bd24-4d86-b954-32cf44a51621" />
+<img width="3000" height="1039" alt="image" src="https://github.com/user-attachments/assets/6817cdd1-bd24-4d86-b954-32cf44a51621" />
 
 
 
