@@ -72,7 +72,7 @@ When adding a drink, users can choose from preset drink options, manually input 
 
 The screen flow begins with the user signing up or logging into the app. If the user is new, they proceed through a guided onboarding flow that collects essential details needed for accurate BAC tracking. Once onboarding is complete, the user is directed to the Golden Path, which serves as the central dashboard for monitoring drinking progress. From the Golden Path, users can navigate to the Add Drink screen, where they choose between presets, manual entry, or barcode scanning. Depending on the option selected, the user either enters drink information or scans a barcode, and the app pre-fills details retrieved from an external API. After confirming the drink, the data is saved to Firestore and the user returns to the Golden Path, which now reflects updated drink totals, risk levels, and sober-time calculations.
 
-<img width="2500" height="750" alt="image" src="https://github.com/user-attachments/assets/6817cdd1-bd24-4d86-b954-32cf44a51621" />
+<img width="3000" height="600" alt="image" src="https://github.com/user-attachments/assets/6817cdd1-bd24-4d86-b954-32cf44a51621" />
 
 
 
