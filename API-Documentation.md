@@ -20,25 +20,6 @@ https://api.barcodelookup.com/v3/products?barcode=9780140157376&formatted=y&key=
 | `barcode` | UPC code scanned by the camera |
 | `key` | Your API key stored securely in FlutterFlow |
 
-## Response Format
-
-The API returns JSON with product information. Example:
-
-```json
-{
-  "products": [
-    {
-      "title": "Modelo Especial Beer",
-      "brand": "Modelo",
-      "manufacturer": "Constellation Brands",
-      "category": "Beer",
-      "images": ["https://example.com/modelo.jpg"],
-      "description": "A smooth pilsner-style lager with a crisp taste.",
-      "size": "355 ml"
-    }
-  ]
-}
-
 ## How SipSmart Uses This Data
 
 When a drink is scanned, the app extracts:
@@ -62,3 +43,23 @@ SipSmart displays fallback options if:
 - API limit is reached  
 
 The user can still enter drinks manually.
+
+
+## Response Format
+
+The API returns JSON with product information. Example:
+
+```json
+{
+  "products": [
+    {
+      "title": "Modelo Especial Beer",
+      "brand": "Modelo",
+      "manufacturer": "Constellation Brands",
+      "category": "Beer",
+      "images": ["https://example.com/modelo.jpg"],
+      "description": "A smooth pilsner-style lager with a crisp taste.",
+      "size": "355 ml"
+    }
+  ]
+}
