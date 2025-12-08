@@ -52,7 +52,7 @@ Because SipSmart doesn’t use Cloud Functions, all core calculations are perfor
 
 These functions power SipSmart’s logic and user feedback.
 
-Examples of functions you use:
+Examples of functions we use:
 * calculateBac()
 * Calculates a live BAC estimate using:
 * total alcohol consumed (grams)
