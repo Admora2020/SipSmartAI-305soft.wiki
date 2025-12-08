@@ -3,19 +3,13 @@ Welcome to the SipSmartAI-305soft wiki!
 # Welcome to the SipSmart AI Wiki!
 Table of Contents
 
-https://github.com/Admora2020/SipSmartAI-305soft/wiki/API-Documentation
-
-https://github.com/Admora2020/SipSmartAI-305soft/wiki/Architecture
-
-https://github.com/Admora2020/SipSmartAI-305soft/wiki/Backend-Services
-
-https://github.com/Admora2020/SipSmartAI-305soft/wiki/Database-Schema
-
-https://github.com/Admora2020/SipSmartAI-305soft/wiki/Metrics
-
-https://github.com/Admora2020/SipSmartAI-305soft/wiki/Overview
-
-https://github.com/Admora2020/SipSmartAI-305soft/wiki/UX-Flow
+* [API Documentation](https://github.com/Admora2020/SipSmartAI-305soft/wiki/API-Documentation)
+* [Architecture](https://github.com/Admora2020/SipSmartAI-305soft/wiki/Architecture)
+* [Backend Services](https://github.com/Admora2020/SipSmartAI-305soft/wiki/Backend-Services)
+* [Database Schema](https://github.com/Admora2020/SipSmartAI-305soft/wiki/Database-Schema)
+* [Metrics](https://github.com/Admora2020/SipSmartAI-305soft/wiki/Metrics)
+* [Overview](https://github.com/Admora2020/SipSmartAI-305soft/wiki/Overview)
+* [UX Flow](https://github.com/Admora2020/SipSmartAI-305soft/wiki/UX-Flow)
 
 # What is SipSmart AI?
 
