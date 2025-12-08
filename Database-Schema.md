@@ -22,7 +22,7 @@ Fields include:
 * photo_url: string
 * uid: string
 
-## Drinks Subcollection (users/{userId}/drinks)
+## Drinks Subcollection 
 
 Fields include:
 
@@ -57,7 +57,7 @@ Fields include:
 * drink_abv: number
 * drink_name: string
 * drink_size: number
-* drink_size_type: string (ex: “ml”)
+* drink_size_type: string 'ml'
 * user: reference to the user document
 
 ## dailyLogs Collection
@@ -74,8 +74,8 @@ userRef: reference to the user document
 
 Fields include:
 
-rating: number (1–5)
-rating_des: string description of the rating
+* rating: number (1–5)
+* rating_des: string description of the rating
 
 ## Data Relationships
 Each main user document contains several subcollections attached to their UID.
